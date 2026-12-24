@@ -1,0 +1,57 @@
+# Local work, backups and portable user data
+/.TEMP/
+/delete/
+Data/
+/.codex/
+/.agents/
+/.claude/
+/.cursor/
+/AGENTS.md
+/CLAUDE.md
+
+# Local configuration and signing material
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.mobileprovision
+notarytool-profile.json
+
+# Dependency, build and release output
+node_modules/
+/.next/
+/out/
+/dist/
+/src-tauri/target/
+/src-tauri/gen/
+*.tsbuildinfo
+/portable/
+/release-artifacts/
+*.exe
+*.msi
+*.msix
+*.msixbundle
+SkillzVault_*.zip
+
+# Test output, diagnostics and editor state
+playwright-report/
+test-results/
+.playwright-cli/
+.playwright/
+blob-report/
+.cache/
+.tmp/
+tmp/
+*.log
+*.trace
+*.har
+.DS_Store
+Thumbs.db
+Desktop.ini

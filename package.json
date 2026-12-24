@@ -1,0 +1,41 @@
+{
+  "name": "skillzvault",
+  "version": "1.2.11",
+  "private": true,
+  "type": "module",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "packageManager": "pnpm@11.17.0",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "node scripts/build-next.mjs",
+    "build:desktop": "node scripts/build-next.mjs --desktop",
+    "typecheck": "tsc --noEmit",
+    "portable:dev": "scripts\\run-with-vs-env.cmd corepack pnpm tauri dev",
+    "portable:build": "scripts\\run-with-vs-env.cmd corepack pnpm tauri build --no-bundle -- --locked",
+    "portable:package": "node scripts/package-portable.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.11.1",
+    "animejs": "^4.2.2",
+    "next": "^16.2.12",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@tauri-apps/cli": "^2.11.4",
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "postcss": "^8.5.23",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3"
+  }
+}
