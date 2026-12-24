@@ -39,7 +39,7 @@ Paste this into a coding agent with terminal access on your Windows PC.
 Set up Skillz Vault on my Windows x64 PC.
 
 1. Open the latest official release:
-   https://github.com/straytags/AISKILLZVAULT/releases/latest
+   https://github.com/straytags/Skillz-Vault/releases/latest
 2. From Assets, download the EXE ending in
    _x64_portable_with_starter_skills.exe.
 3. Save it in a Skillz Vault folder inside my Documents folder.
@@ -52,13 +52,13 @@ If you don’t need the starter skill library, replace `_x64_portable_with_start
 
 ## Get the app
 
-| [Download with starter skills ↓](https://github.com/straytags/AISKILLZVAULT/releases/latest/download/SkillzVault_1.2.11_x64_portable_with_starter_skills.exe) | [Download app only ↓](https://github.com/straytags/AISKILLZVAULT/releases/latest/download/SkillzVault_1.2.11_x64_portable.exe) |
+| [Download with starter skills ↓](https://github.com/straytags/Skillz-Vault/releases/latest/download/SkillzVault_1.2.11_x64_portable_with_starter_skills.exe) | [Download app only ↓](https://github.com/straytags/Skillz-Vault/releases/latest/download/SkillzVault_1.2.11_x64_portable.exe) |
 | :--- | :--- |
 | Start with the built-in skill library. | Start with your own skills. |
 
 Save the EXE in a folder you can write to, such as `Documents\Skillz Vault`, and double-click it. Pick your agent in the app, enable a skill, and ask the agent to use it by name.
 
-[Release notes and files ↗](https://github.com/straytags/AISKILLZVAULT/releases/latest)
+[Release notes and files ↗](https://github.com/straytags/Skillz-Vault/releases/latest)
 
 ### Updating, moving the app, and WebView2
 
